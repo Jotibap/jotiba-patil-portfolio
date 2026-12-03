@@ -54,7 +54,6 @@ const EDU = [
     "2023 – 2025",
     "Master of Computer Applications (MCA)",
     "Jain (Deemed-to-be) University, Bengaluru",
-    "CGPA: 7.86",
   ],
 ];
 
@@ -64,11 +63,8 @@ const PROJECTS = [
     [
       "Java",
       "Spring Boot",
-      "Hibernate",
       "PostgreSQL",
-      "HTML",
-      "CSS",
-      "JavaScript",
+      "React",
     ],
     [
       "Spring Boot backend using MVC with Controller, Service and Repository layers.",
